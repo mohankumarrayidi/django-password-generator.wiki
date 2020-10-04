@@ -1,4 +1,4 @@
-# Welcome to the EIM SDK wiki!
+## Welcome to the EIM SDK wiki!
 
 
 1. [getUserDetails](https://github.com/mohankumarrayidi/django-password-generator/wiki/GetUserDetails)
