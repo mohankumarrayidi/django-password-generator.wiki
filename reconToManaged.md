@@ -10,5 +10,5 @@ Perform recon from managed object to EIIS Target.
 
 ### Examples:
 
-> result.reconToManaged('50002185707' , 'AD')
+> result.reconToManaged('50002185333707' , 'AD')
 
