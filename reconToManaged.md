@@ -1,6 +1,6 @@
 ## reconToManaged
 
-Perform recon from managed object to EIIS Target.
+Perform recon from user profile to Target managed Object.
 
 
 `param corpID `: CorpID of User.
