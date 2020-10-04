@@ -1,1 +1,1 @@
-ssss
+[GetUserDetails](https://github.com/mohankumarrayidi/django-password-generator/wiki/GetUserDetails)
