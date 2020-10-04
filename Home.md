@@ -3,7 +3,7 @@ Welcome to the django-password-generator wiki!
 
 
 
-[getUserDetails]
+getUserDetails
 
 Returns the profile details of the specified user.
 
