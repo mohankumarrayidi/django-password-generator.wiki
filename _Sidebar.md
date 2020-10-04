@@ -1,1 +1,2 @@
-[GetUserDetails](https://github.com/mohankumarrayidi/django-password-generator/wiki/GetUserDetails)
+* [GetUserDetails](https://github.com/mohankumarrayidi/django-password-generator/wiki/GetUserDetails)
+* [reconToManaged](https://github.com/mohankumarrayidi/django-password-generator/wiki/reconToManaged)
