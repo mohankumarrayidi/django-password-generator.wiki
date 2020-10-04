@@ -1,1 +1,1 @@
-Welcome to the django-password-generator wiki!
+# Welcome to the django-password-generator wiki!
