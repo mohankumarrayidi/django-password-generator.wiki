@@ -1,1 +1,5 @@
 # Welcome to the django-password-generator wiki!
+
+
+*[getUserDetails](https://github.com/mohankumarrayidi/django-password-generator/wiki/_Sidebar/_edit)
+
