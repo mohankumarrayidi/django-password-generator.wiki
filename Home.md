@@ -3,7 +3,7 @@ Welcome to the django-password-generator wiki!
 
 
 
-
+[getUserDetails](1)
 
 Returns the profile details of the specified user.
 
@@ -12,7 +12,7 @@ Returns the profile details of the specified user.
 
 `param retAll: `True if you need 'effectiveRoles','effectiveAssignments' Ex: `result.getUserDetails('mkumarrayi',True)`
 
-### Examples:
+Examples:
 
 > result.getUserDetails('mku')
 
