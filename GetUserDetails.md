@@ -9,17 +9,17 @@ Returns the profile details of the specified user.
 
 ### Examples:
 
-> result.getUserDetails('mkumarrayi')
+> result.getUserDetails('mku')
 
-> result.getUserDetails('296854')
+> result.getUserDetails('296333854')
 
-> result.getUserDetails('A4183121')
+> result.getUserDetails('A4183134421')
 
-> result.getUserDetails('50002185707')
+> result.getUserDetails('50004562185707')
 
-> result.getUserDetails('mohan_kumarrayidi@intuit.com')
+> result.getUserDetails('mohan@gmail.com')
 
-> result.getUserDetails('e0f018fc-2998-433c-9af0-9c2aa036b680')
+> result.getUserDetails('r45663w4-2998-433c-1245-9c2aa036b680')
 
 
 
